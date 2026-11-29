@@ -1,7 +1,7 @@
 :root {
     --bg: #282f3a;
-    --bg2: #161b22;
-    --nav: #525255;
+    --bg2: #11141b;
+    --nav: #4e4e55;
     --fg: #c9d1d9;
     --muted: #a3aeb9;
     --link: #EFA94A;
@@ -162,6 +162,11 @@ section.embeds {
 #nopress {
     color: var(--muted);
 }
+
+.italic-nowrap {
+    white-space: nowrap;
+}
+
 
 footer {
     width: 100%;
